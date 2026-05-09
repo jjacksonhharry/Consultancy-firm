@@ -67,7 +67,7 @@ export default function Insights() {
 
         {/* ── Featured Post ── */}
         {active === 'all' && filtered[0] && (
-          <div className="bg-navy rounded-2xl overflow-hidden mb-8 reveal">
+          <div className="bg-gradient-to-br from-navy via-navy-mid to-navy rounded-3xl overflow-hidden mb-8 reveal shadow-float">
             <div className="grid grid-cols-1 lg:grid-cols-12">
               <div className="lg:col-span-8 p-10 md:p-14">
                 <span className={`tag ${categoryColors[filtered[0].category] || 'tag-navy'} mb-5 inline-flex`}>
@@ -104,7 +104,7 @@ export default function Insights() {
           {(active === 'all' ? filtered.slice(1) : filtered).map((post, i) => (
             <article
               key={post.id}
-              className={`card-premium rounded-2xl overflow-hidden group reveal${i > 0 ? ` reveal-delay-${Math.min(i, 3)}` : ''}`}
+              className={`card-premium rounded-3xl overflow-hidden group reveal${i > 0 ? ` reveal-delay-${Math.min(i, 3)}` : ''}`}
             >
               {/* Placeholder image area */}
               <div className="bg-surface-1 h-44 flex items-center justify-center border-b border-black/4">

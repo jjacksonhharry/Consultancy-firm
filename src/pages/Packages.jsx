@@ -61,11 +61,11 @@ export default function Packages() {
           {packages.map((pkg, i) => (
             <div
               key={pkg.id}
-              className={`rounded-2xl p-8 flex flex-col relative reveal${i > 0 ? ` reveal-delay-${i}` : ''} ${
+              className={`rounded-3xl p-8 flex flex-col relative reveal${i > 0 ? ` reveal-delay-${i}` : ''} ${
                 pkg.dark
-                  ? 'bg-navy'
+                  ? 'bg-gradient-to-br from-navy via-navy-mid to-navy shadow-float'
                   : pkg.featured
-                  ? 'bg-white border-2 border-emerald shadow-float-emerald'
+                  ? 'bg-white border-2 border-emerald shadow-float-emerald scale-105 md:scale-110'
                   : 'bg-white border border-black/6 shadow-soft'
               }`}
             >
@@ -127,7 +127,7 @@ export default function Packages() {
         </div>
 
         {/* ── Trust strip ── */}
-        <div className="bg-surface-1 rounded-2xl p-8 mb-24 border border-black/5 reveal">
+        <div className="bg-gradient-to-br from-surface-1 to-white rounded-3xl p-8 md:p-12 mb-24 border border-black/6 shadow-soft reveal">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
             {[
               { icon: 'lock', label: 'No hidden costs', desc: 'All implementation within scope is included.' },

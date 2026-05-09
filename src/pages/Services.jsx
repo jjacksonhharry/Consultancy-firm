@@ -127,7 +127,7 @@ export default function Services() {
       </section>
 
       {/* ── Advisory — standalone strip ── */}
-      <section className="bg-surface-1 py-16 border-y border-black/5">
+      <section className="bg-gradient-to-br from-surface-1 to-white py-16 border-y border-black/6 shadow-soft">
         <div className="max-w-7xl mx-auto px-5 md:px-10 reveal">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-7">
@@ -183,7 +183,7 @@ export default function Services() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
           <Link
             to="/tools/profit"
-            className="card-premium rounded-2xl p-8 group block reveal"
+            className="card-premium rounded-3xl p-8 group block reveal"
           >
             <div className="flex items-start gap-5">
               <div className="w-12 h-12 rounded-xl bg-emerald/10 flex items-center justify-center flex-shrink-0">
@@ -204,7 +204,7 @@ export default function Services() {
 
           <Link
             to="/tools/vehicle"
-            className="card-premium rounded-2xl p-8 group block reveal reveal-delay-1"
+            className="card-premium rounded-3xl p-8 group block reveal reveal-delay-1"
           >
             <div className="flex items-start gap-5">
               <div className="w-12 h-12 rounded-xl bg-emerald/10 flex items-center justify-center flex-shrink-0">

@@ -62,7 +62,7 @@ export default function About() {
           </div>
 
           <div className="lg:col-span-5 lg:col-start-8 reveal reveal-delay-2">
-            <div className="bg-navy rounded-2xl aspect-square flex items-center justify-center relative overflow-hidden">
+            <div className="bg-gradient-to-br from-navy to-navy-light rounded-3xl aspect-square flex items-center justify-center relative overflow-hidden shadow-float">
               <div
                 className="absolute inset-0 pointer-events-none"
                 style={{ background: 'radial-gradient(ellipse at 60% 40%, rgba(22,163,122,0.15) 0%, transparent 60%)' }}
@@ -83,7 +83,7 @@ export default function About() {
         </div>
 
         {/* ── Mission ── */}
-        <div className="bg-navy rounded-2xl p-10 md:p-14 mb-24 relative overflow-hidden reveal">
+        <div className="bg-gradient-to-br from-navy via-navy-mid to-navy rounded-3xl p-10 md:p-14 mb-24 relative overflow-hidden reveal shadow-float">
           <div
             className="absolute inset-0 pointer-events-none"
             style={{ background: 'radial-gradient(ellipse at 80% 50%, rgba(22,163,122,0.1) 0%, transparent 60%)' }}
@@ -134,7 +134,7 @@ export default function About() {
             ].map((v, i) => (
               <div
                 key={v.title}
-                className={`card-premium rounded-2xl p-8 reveal${i > 0 ? ` reveal-delay-${i}` : ''}`}
+                className={`card-premium rounded-3xl p-8 reveal${i > 0 ? ` reveal-delay-${i}` : ''}`}
               >
                 <div className="w-10 h-10 rounded-xl bg-surface-1 flex items-center justify-center mb-5">
                   <span className="material-symbols-outlined text-navy text-xl">{v.icon}</span>
@@ -233,7 +233,7 @@ export default function About() {
             ].map((member, i) => (
               <div
                 key={member.name}
-                className={`card-premium rounded-2xl overflow-hidden reveal${i > 0 ? ` reveal-delay-${i}` : ''}`}
+                className={`card-premium rounded-3xl overflow-hidden reveal${i > 0 ? ` reveal-delay-${i}` : ''}`}
               >
                 {/* Avatar area */}
                 <div
