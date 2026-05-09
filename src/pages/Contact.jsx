@@ -39,7 +39,7 @@ export default function Contact() {
 
           {/* ── Form ── */}
           <div className="lg:col-span-7 reveal">
-            <div className="bg-white rounded-2xl border border-black/6 shadow-soft p-8 md:p-10">
+            <div className="bg-white rounded-3xl border border-black/6 shadow-soft p-8 md:p-10">
               <h2
                 className="font-editorial text-2xl md:text-3xl text-navy mb-1"
                 style={{ letterSpacing: '-0.01em' }}
@@ -126,7 +126,7 @@ export default function Contact() {
             </a>
 
             {/* Contact details */}
-            <div className="bg-white rounded-2xl border border-black/6 p-6 space-y-5">
+            <div className="bg-white rounded-3xl border border-black/6 p-6 space-y-5 shadow-soft">
               <h3 className="font-heading font-semibold text-navy text-sm">Direct Contact</h3>
               {[
                 { icon: 'call', label: 'Phone', value: '+254 700 000 000', href: 'tel:+254700000000' },
@@ -152,7 +152,7 @@ export default function Contact() {
             </div>
 
             {/* Map placeholder */}
-            <div className="rounded-2xl overflow-hidden h-48 bg-surface-1 border border-black/6 flex items-center justify-center relative">
+            <div className="rounded-3xl overflow-hidden h-48 bg-gradient-to-br from-surface-1 to-white border border-black/6 flex items-center justify-center relative shadow-soft">
               <div className="text-center">
                 <span className="material-symbols-outlined text-4xl text-emerald/40 icon-fill">location_on</span>
                 <p className="font-semibold text-navy text-sm mt-2">Westlands, Nairobi</p>
@@ -171,7 +171,7 @@ export default function Contact() {
             </div>
 
             {/* Availability indicator */}
-            <div className="bg-emerald/6 border border-emerald/15 rounded-xl px-5 py-4 flex items-center gap-3">
+            <div className="bg-emerald/6 border border-emerald/20 rounded-2xl px-5 py-4 flex items-center gap-3 shadow-soft">
               <span className="w-2 h-2 rounded-full bg-emerald flex-shrink-0 animate-pulse" />
               <p className="text-emerald text-xs font-semibold">Available for new engagements</p>
             </div>

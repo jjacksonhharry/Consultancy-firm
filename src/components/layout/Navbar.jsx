@@ -95,12 +95,20 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <button
             onClick={() => setBookingOpen(true)}
-            className="hidden md:flex items-center gap-2 px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200"
+            className="hidden md:flex items-center gap-2 px-6 py-2.5 rounded-xl text-sm font-semibold transition-all duration-300 shadow-soft"
             style={
               isDark
-                ? { background: '#16a37a', color: '#ffffff' }
+                ? { background: '#16a37a', color: '#ffffff', boxShadow: '0 8px 20px rgba(22,163,122,0.25)' }
                 : { background: '#0a0f1e', color: '#ffffff' }
             }
+            onMouseEnter={e => {
+              e.currentTarget.style.transform = isDark ? 'translateY(-1px)' : 'none';
+              e.currentTarget.style.boxShadow = isDark ? '0 12px 28px rgba(22,163,122,0.35)' : 'none';
+            }}
+            onMouseLeave={e => {
+              e.currentTarget.style.transform = 'none';
+              e.currentTarget.style.boxShadow = isDark ? '0 8px 20px rgba(22,163,122,0.25)' : 'none';
+            }}
           >
             Book a Call
           </button>

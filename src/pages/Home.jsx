@@ -64,13 +64,13 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-3">
                 <button
                   onClick={() => setBookingOpen(true)}
-                  className="btn-primary px-7 py-3.5 rounded-xl text-sm font-semibold"
+                  className="btn-primary px-7 py-3.5 rounded-xl text-sm font-semibold shadow-float-emerald"
                 >
                   Book a Strategy Call
                 </button>
                 <Link
                   to="/services"
-                  className="btn-ghost px-7 py-3.5 rounded-xl text-sm font-medium text-center"
+                  className="btn-ghost px-7 py-3.5 rounded-xl text-sm font-medium text-center hover:bg-white/12 hover:border-white/40"
                 >
                   See What We Do
                 </Link>
@@ -183,7 +183,7 @@ export default function Home() {
 
         {/* Featured service — full width */}
         <div className="mt-12 reveal">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 rounded-2xl overflow-hidden border border-black/6 bg-white shadow-soft">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-0 rounded-3xl overflow-hidden border border-black/6 bg-white shadow-float">
             <div className="lg:col-span-7 p-10 md:p-12 flex flex-col justify-between">
               <div>
                 <div className="flex items-center gap-3 mb-6">
@@ -388,7 +388,7 @@ export default function Home() {
 
           <div className="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-5 reveal reveal-delay-1">
             {/* Big stat 1 */}
-            <div className="bg-navy rounded-2xl p-8 relative overflow-hidden">
+            <div className="bg-gradient-to-br from-navy via-navy-mid to-navy rounded-3xl p-8 relative overflow-hidden shadow-float">
               <div className="absolute top-0 right-0 w-32 h-32 rounded-bl-full bg-emerald/8" />
               <p className="stat-number text-6xl text-emerald mb-2">23%</p>
               <p className="font-heading font-semibold text-white text-base mb-3">Pricing Error Reduction</p>
@@ -398,7 +398,7 @@ export default function Home() {
             </div>
 
             {/* Big stat 2 */}
-            <div className="bg-surface-1 rounded-2xl p-8 border border-black/5 relative overflow-hidden">
+            <div className="bg-gradient-to-br from-surface-1 to-white rounded-3xl p-8 border border-black/5 relative overflow-hidden shadow-soft">
               <div className="absolute top-0 right-0 w-32 h-32 rounded-bl-full bg-gold/8" />
               <p className="stat-number text-6xl text-gold mb-2">4.2M</p>
               <p className="font-heading font-semibold text-navy text-base mb-1">KSh Value Recovered</p>
@@ -408,7 +408,7 @@ export default function Home() {
             </div>
 
             {/* Supporting stats */}
-            <div className="bg-surface-1 rounded-2xl p-8 border border-black/5 flex items-center gap-6">
+            <div className="bg-gradient-to-br from-surface-1 to-white rounded-3xl p-8 border border-black/5 flex items-center gap-6 shadow-soft">
               <div>
                 <p className="stat-number text-4xl text-navy">150+</p>
                 <p className="text-text-muted text-sm mt-1">SMEs Served</p>
@@ -421,13 +421,13 @@ export default function Home() {
             </div>
 
             {/* CTA card */}
-            <div className="bg-emerald rounded-2xl p-8 flex flex-col justify-between">
+            <div className="bg-gradient-to-br from-emerald to-emerald-dark rounded-3xl p-8 flex flex-col justify-between shadow-float-emerald">
               <p className="font-editorial text-2xl text-white leading-snug italic">
                 "Ready to see your numbers?"
               </p>
               <button
                 onClick={() => setBookingOpen(true)}
-                className="mt-6 bg-white text-emerald font-semibold text-sm px-5 py-3 rounded-xl hover:bg-white/90 transition-colors w-fit"
+                className="mt-6 bg-white text-emerald font-semibold text-sm px-5 py-3 rounded-xl hover:bg-white/90 transition-colors w-fit shadow-soft"
               >
                 Book a Strategy Call
               </button>
@@ -439,7 +439,7 @@ export default function Home() {
       {/* ════════════════════════════════════════
           TESTIMONIALS — editorial quote style
       ════════════════════════════════════════ */}
-      <section className="py-28 bg-surface-1">
+      <section className="py-28 bg-gradient-to-br from-surface-1 to-white">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
           <div className="text-center mb-16 reveal">
             <Tag>Client Outcomes</Tag>
@@ -456,7 +456,7 @@ export default function Home() {
             {testimonials.map((t, i) => (
               <div
                 key={t.id}
-                className={`bg-white rounded-2xl p-8 md:p-10 border border-black/5 shadow-soft reveal${i > 0 ? ' reveal-delay-1' : ''}`}
+                className={`bg-white rounded-3xl p-8 md:p-10 border border-black/5 shadow-soft reveal${i > 0 ? ' reveal-delay-1' : ''} hover:shadow-card hover:border-black/8 transition-all duration-300`}
               >
                 <div className="quote-mark mb-2">"</div>
                 <p className="text-charcoal text-lg leading-relaxed font-light mb-8" style={{ fontFamily: 'DM Sans, sans-serif' }}>
@@ -508,7 +508,7 @@ export default function Home() {
           FINAL CTA — full-bleed editorial
       ════════════════════════════════════════ */}
       <section className="mx-5 md:mx-10 mb-16 rounded-3xl overflow-hidden relative">
-        <div className="bg-navy py-20 px-8 md:px-16 relative overflow-hidden">
+        <div className="bg-gradient-to-br from-navy via-navy-mid to-navy py-24 md:py-32 px-8 md:px-16 relative overflow-hidden">
           <div
             className="absolute inset-0 pointer-events-none"
             style={{ background: 'radial-gradient(ellipse at 70% 50%, rgba(22,163,122,0.12) 0%, transparent 60%)' }}
@@ -523,25 +523,25 @@ export default function Home() {
           <div className="relative z-10 max-w-3xl mx-auto text-center reveal">
             <Tag>Start Today</Tag>
             <h2
-              className="font-editorial text-4xl md:text-5xl text-white mt-5 mb-5 leading-tight"
+              className="font-editorial text-4xl md:text-5xl text-white mt-6 mb-6 leading-tight"
               style={{ letterSpacing: '-0.02em' }}
             >
               Your business is leaving<br />
               <span className="italic text-emerald-light">money on the table.</span>
             </h2>
-            <p className="text-white/50 text-base mb-10 max-w-md mx-auto leading-relaxed">
+            <p className="text-white/50 text-base mb-12 max-w-md mx-auto leading-relaxed">
               A 45-minute strategy call is all it takes to identify your biggest profit opportunity. No commitment required.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <button
                 onClick={() => setBookingOpen(true)}
-                className="btn-primary px-8 py-4 rounded-xl text-sm font-semibold"
+                className="btn-primary px-8 py-4 rounded-xl text-sm font-semibold shadow-float-emerald hover:shadow-float-emerald"
               >
                 Book Free Strategy Call
               </button>
               <Link
                 to="/packages"
-                className="btn-ghost px-8 py-4 rounded-xl text-sm font-medium text-center"
+                className="btn-ghost px-8 py-4 rounded-xl text-sm font-medium text-center hover:bg-white/12 hover:border-white/40"
               >
                 View Packages
               </Link>
